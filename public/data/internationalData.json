@@ -33,7 +33,13 @@
     "href": "https://doi.org/10.1145/3799682.3839980",
     "keywords": ["LLM", "benchmark", "SUMO", "traffic simulation"],
     "images": [
-      "/researchImg/CIKM2026_SUMO-SimQA_overview.png"
+      {"url": "/researchImg/CIKM2026_SUMO-SimQA_overview.png",
+       "title": "Overview of Plan-Execute-Revise (PER)",
+       "caption": "The agent first drafts a plan, then executes the plan through a Python interpreter, and at every round decides whether to continue with the current plan or to revise it."},
+      {"url": "/researchImg/CIKM2026_SUMO-SimQA_question_template.png",
+       "type": "table",
+       "title": "The 32 question types in SUMO-SimQA, grouped by reasoning difficulty",
+       "caption": "Checkmarks indicate which SUMO files are required to answer the question. Each type has 5 sampled questions per network. Placeholders: {E} edge, {V} vehicle, {J} junction, {A,B} junction pair, {T} timestep, {TLS} traffic light, {t1,t2} time window in seconds."}
     ],
     "abstract": "SUMO (Simulation of Urban MObility) is a widely used open-source traffic simulator for urban mobility research, operations, and planning. While recent work has integrated SUMO with large language models (LLMs) to automate scenario generation and result interpretation, a fundamental question remains unanswered: can LLMs answer decision-relevant questions grounded in SUMO simulation files? This setting is uniquely challenging because most practitioner questions require integrating evidence across multiple files, and even a single log file can exceed the context window of current LLMs. To answer this question, we introduce SUMO-SimQA, a benchmark designed to evaluate LLM reasoning over SUMO simulation files. SUMO-SimQA comprises 480 questions that span five SUMO file types and three traffic networks, organized into three levels of reasoning complexity (retrieval, reasoning, and cross-file reasoning). We find that naive approaches fail substantially on cross-file reasoning tasks, revealing a critical gap in existing LLM-SUMO pipelines. To address this challenge, we propose Plan-Execute-Revise (PER), adapting planning and iterative revision to the large, cross-file setting of SUMO-based traffic QA. PER improves accuracy on the hardest cross-file reasoning tasks over ReAct-based approaches (56.0%→82.0%), demonstrating that structured reasoning strategies are essential for reliable performance on these tasks. Our benchmark and code are available on [GitHub (link)](https://github.com/urban-ai-institute/kra34-sumo-llm-qa-benchmark)."
   },
@@ -45,7 +51,7 @@
     "conference": "GeoSIM '25: 8th ACM SIGSPATIAL International Workshop on Geospatial Simulation",
     "date": "2025",
     "href": "https://dl.acm.org/doi/abs/10.1145/3764921.3770151",
-    "keywords": ["LLM", "simulation", "traffic forecasting"],
+    "keywords": ["LLM", "agent", "SUMO", "traffic simulation"],
     "summary": "City planners and policymakers often need to explore \"what if\" ideas, such as how to ease rush hour congestion or improve traffic flow. Yet most traffic simulators depend on complicated scripts, large datasets, and technical skills that make them difficult for non-experts to use.\n\nOur work presents **AgentSUMO**, an AI agent that makes traffic simulation as easy as having a conversation. Instead of writing code, users can simply describe their goals in everyday language. Even when a request is abstract or incomplete like saying \"find a way to reduce traffic around downtown\", the AI interprets the intention, asks follow-up questions, fills in the missing details, and automatically builds and runs a simulation in SUMO.\n\nThe agent does more than follow commands. It works with the user to plan experiments, test policies such as signal coordination or road closures, and present the results in a clear and visual way. In experiments on a Manhattan road network, AgentSUMO showed that it can intelligently design and optimize traffic scenarios that improve travel time and traffic flow.\n\nIn essence, AgentSUMO makes traffic simulation interactive and approachable, allowing people to explore and experiment with city mobility through simple conversation with AI.",
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a",
@@ -404,7 +410,7 @@
     "conference": "The 31st KKHTCNN Symposium",
     "date": "2018",
     "href": "https://koasas.kaist.ac.kr/handle/10203/247757",
-    "keywords": ["UAV", "safety", "autonomous driving"],
+    "keywords": ["UAV", "safety", "collision avoidance"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -500,7 +506,7 @@
     "conference": "The 22nd ATRS(Aviation Transport Research Society) World Conference",
     "date": "2018",
     "href": "https://koasas.kaist.ac.kr/handle/10203/248000",
-    "keywords": ["UAV", "safety", "autonomous driving"],
+    "keywords": ["UAV", "safety", "collision avoidance"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -607,7 +613,7 @@
     "conference": "AIP Conference Proceedings",
     "date": "2016",
     "href": "https://pubs.aip.org/aip/acp/article-abstract/1790/1/150027/577261",
-    "keywords": ["autonomous driving", "simulation", "infrastructure"],
+    "keywords": ["logistics", "simulation", "infrastructure"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -629,7 +635,7 @@
     "authors": "Y. Noh, Y. Yoon",
     "conference": "INFORMS 2016",
     "href": "https://pubs.aip.org/aip/acp/article-abstract/1790/1/150027/577261",
-    "keywords": ["autonomous driving", "simulation", "infrastructure"],
+    "keywords": ["logistics", "simulation", "infrastructure"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },

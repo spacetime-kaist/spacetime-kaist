@@ -8,7 +8,7 @@ import NavbarCategorized from './utility/NavbarCategorized';
 const Rule = () => <hr className="border-t border-gray-200 my-0" />;
 function Layout() {
     return (
-<div id='top' className="font-display flex flex-col justify-center items-center overflow-hidden">
+<div id='top' className="font-display flex flex-col justify-center items-center overflow-x-clip">
     <div className="w-screen min-h-[100vh] min-w-[320px] bg-welcomeHome lg:bg-cover bg-contain bg-no-repeat">
     {/* Invisible div to fix navbar overlapping content */}
     <div className="w-full h-16"/>

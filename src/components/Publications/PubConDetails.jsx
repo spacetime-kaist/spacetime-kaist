@@ -30,6 +30,82 @@ function longPodcastUrl(pub) {
   return null;
 }
 
+/*
+ * Each entry in `images` is one figure. Accepted forms:
+ *   "/a.png"                                        -> one image, no caption
+ *   ["/a.png", "/b.png"]                            -> sub-figures (a), (b), no caption
+ *   { url: "/a.png", title, caption }               -> one image with caption
+ *   { url: ["/a.png", "/b.png"], title, caption }   -> sub-figures sharing one caption
+ * `title` is the bold caption heading; `caption` is the smaller description under it.
+ * Add `type: "table"` to label an entry "Table N" instead of "Fig. N"; figures and tables are numbered separately.
+ */
+const FIGURE_LABELS = { figure: "Fig.", table: "Table" };
+
+function normalizeImages(images) {
+  if (!Array.isArray(images)) return [];
+  const counts = {};
+  return images
+    .map((img) => {
+      const raw = typeof img === "string" || Array.isArray(img) ? { url: img } : img || {};
+      const urls = (Array.isArray(raw.url) ? raw.url : [raw.url]).filter(Boolean);
+      const type = raw.type === "table" ? "table" : "figure";
+      return { urls, type, title: raw.title?.trim() || "", caption: raw.caption?.trim() || "" };
+    })
+    .filter((fig) => fig.urls.length > 0)
+    .map((fig) => {
+      counts[fig.type] = (counts[fig.type] || 0) + 1;
+      return { ...fig, label: `${FIGURE_LABELS[fig.type]} ${counts[fig.type]}` };
+    });
+}
+
+const SUBFIGURE_COLUMNS = { 2: "sm:grid-cols-2", 3: "sm:grid-cols-3" };
+
+function Figure({ figure, alt }) {
+  const { urls, label: figureLabel, title, caption } = figure;
+  const isGroup = urls.length > 1;
+
+  return (
+    <figure className="sm:mx-5">
+      {isGroup ? (
+        <div className={`grid grid-cols-1 gap-4 ${SUBFIGURE_COLUMNS[urls.length] || "sm:grid-cols-3"}`}>
+          {urls.map((url, idx) => {
+            const label = `(${String.fromCharCode(97 + idx)})`;
+            return (
+              <div key={`${url}-${idx}`} className="flex flex-col items-center">
+                <img
+                  src={url}
+                  alt={`${alt} ${label}`}
+                  className="w-full max-w-80 sm:max-w-none border border-slate-500 object-contain rounded-sm"
+                />
+                <span className="mt-1.5 text-xs font-medium text-gray-500">{label}</span>
+              </div>
+            );
+          })}
+        </div>
+      ) : (
+        <img
+          src={urls[0]}
+          alt={alt}
+          className="border border-slate-500 w-120 max-w-full object-contain rounded-sm"
+        />
+      )}
+
+      {(title || caption) && (
+        <figcaption className="mt-3">
+          {title && (
+            <p className="text-sm font-semibold text-gray-800">
+              <span className="text-gray-500">{figureLabel}:</span> {title}
+            </p>
+          )}
+          {caption && (
+            <p className={`${title ? "mt-1" : ""} text-xs leading-relaxed text-gray-500`}>{caption}</p>
+          )}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
 export default function PubDetails() {
   const { slug } = useParams();
   const navigate = useNavigate();
@@ -93,9 +169,10 @@ export default function PubDetails() {
   }
 
   const venue = venueLine(pub);
+  const images = normalizeImages(pub.images);
 
   return (
-    <div className="min-h-screen bg-gray-50 p-8 pb-16">
+    <div className="min-h-screen bg-gray-50 px-0 pt-6 pb-16 sm:p-8 sm:pb-16">
       <div className="max-w-3xl mx-auto">
         <div className="flex items-center justify-between mb-8">
           <Link
@@ -131,7 +208,7 @@ export default function PubDetails() {
           </div>
         </div>
 
-        <article className="bg-white rounded-sm border border-gray-200 border-l-4 border-slate-600 shadow-sm p-6 sm:p-8">
+        <article className="bg-white rounded-sm border border-gray-200 border-l-4 border-slate-600 shadow-sm p-4 sm:p-8">
           <h1 className="text-2xl sm:text-3xl font-bold text-gray-900 leading-snug">{pub.title}</h1>
 
           <dl className="mt-6 space-y-3 text-gray-700">
@@ -185,10 +262,19 @@ export default function PubDetails() {
             </section>
           ) : null}
 
-          {pub.images && <section className="mt-5">
-            <h2 className="text-sm font-semibold uppercase tracking-wide text-gray-500">Image</h2>
-            <img src={pub.images[0].url || pub.images[0]} alt={pub.title} className="my-3 sm:mx-5 border border-slate-500 w-120 object-contain rounded-sm" />
-            {/* <p className="text-xs text-gray-400">{pub.images[0].caption}</p> */}
+          {images.length > 0 && <section className="mt-5">
+            <h2 className="text-sm font-semibold uppercase tracking-wide text-gray-500">
+              {images.length > 1 ? 'Images' : 'Image'}
+            </h2>
+            <div className="mt-3 space-y-8">
+              {images.map((figure, idx) => (
+                <Figure
+                  key={`${figure.urls[0]}-${idx}`}
+                  figure={figure}
+                  alt={figure.title || `${pub.title} — ${figure.label}`}
+                />
+              ))}
+            </div>
           </section>}
 
           {pub.youtube && <section className="mt-5">

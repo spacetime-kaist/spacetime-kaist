@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import { useLocation, useSearchParams } from 'react-router-dom';
 import { useDataLoader } from '../hooks/useDataLoader';
+import { useSmoothFollow } from '../hooks/useSmoothFollow';
 
 const formatDate = (start, end) => {
   if (!start) return null;
@@ -51,6 +52,12 @@ const categoryStyles = {
   lablife: 'bg-orange-100 text-orange-800'
 };
 const getCategoryStyle = (category) => categoryStyles[category] || 'bg-slate-100 text-slate-600';
+
+// Tags shown as #chips: hashtags (event type, e.g. Seminar, Award) first, then keywords (venues, organizations, topics).
+// `keyword` is the old field name, still read so older entries keep their tags.
+const eventKeywords = (event) => event.keywords || event.keyword || [];
+const eventTags = (event) => [...new Set([...(event.hashtag || []), ...eventKeywords(event)])];
+
 const EventMasonryCard = (event) => (
   <article
     id={event.id}
@@ -107,10 +114,10 @@ const EventMasonryCard = (event) => (
         </div>
       )}
 
-      {/* Keywords as tags */}
-      {event.keyword?.length > 0 && (
+      {/* Hashtags, then keywords, as tags */}
+      {eventTags(event).length > 0 && (
         <div className="mb-3 flex flex-wrap gap-1.5">
-          {event.keyword.map((k, idx) => (
+          {eventTags(event).map((k, idx) => (
             <span
               key={idx}
               className="rounded bg-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600"
@@ -219,10 +226,11 @@ const EventMasonryCard = (event) => (
 export default function EventsPage() {
   const { data: lablifeData, loading: lablifeLoading } = useDataLoader('lablifeData');
   const { data: outreachData, loading: outreachLoading } = useDataLoader('outreachData');
+  const { trackRef: sidebarRef, boxRef: sidebarBoxRef } = useSmoothFollow({ enabled: !lablifeLoading && !outreachLoading });
   const [searchParams] = useSearchParams();
   const location = useLocation();
   const [selectedCategory, setSelectedCategory] = useState(null);
-  const [selectedKeywords, setSelectedKeywords] = useState([]);
+  const [selectedKeyword, setSelectedKeyword] = useState(null);
   const [keywordSearch, setKeywordSearch] = useState('');
   const [expandedYears, setExpandedYears] = useState([]);
 
@@ -236,22 +244,26 @@ export default function EventsPage() {
     }
     const yearSet = new Set();
     const catSet = new Set();
+    const hashtagSet = new Set();
     const kwSet = new Set();
     eventsData.forEach((e) => {
       if (e.start) yearSet.add(new Date(e.start).getFullYear());
       if (e.category) catSet.add(e.category);
-      (e.keyword || []).forEach((k) => kwSet.add(k));
+      (e.hashtag || []).forEach((k) => hashtagSet.add(k));
+      eventKeywords(e).forEach((k) => kwSet.add(k));
     });
     const years = Array.from(yearSet).sort((a, b) => b - a);
     const categories = Array.from(catSet).sort();
-    const keywords = Array.from(kwSet).sort();
+    // One chip list: hashtags (event types) first, then keywords; a value in both is listed once.
+    const keywords = [
+      ...Array.from(hashtagSet).sort(),
+      ...Array.from(kwSet).filter((k) => !hashtagSet.has(k)).sort(),
+    ];
 
     const filtered = eventsData.filter((event) => {
       const matchCategory =
         !selectedCategory || (event.category && event.category === selectedCategory);
-      const matchKeyword =
-        selectedKeywords.length === 0 ||
-        (event.keyword && event.keyword.some((k) => selectedKeywords.includes(k)));
+      const matchKeyword = !selectedKeyword || eventTags(event).includes(selectedKeyword);
       return matchCategory && matchKeyword;
     });
 
@@ -277,19 +289,18 @@ export default function EventsPage() {
       filteredEvents: filtered,
       eventsByYear: sortedByYear,
     };
-  }, [eventsData, selectedCategory, selectedKeywords]);
+  }, [eventsData, selectedCategory, selectedKeyword]);
 
   const toggleCategory = (cat) => {
     setSelectedCategory((prev) => (prev === cat ? null : cat));
   };
+  // Single-select: clicking a keyword replaces the current one; clicking it again clears it.
   const toggleKeyword = (kw) => {
-    setSelectedKeywords((prev) =>
-      prev.includes(kw) ? prev.filter((k) => k !== kw) : [...prev, kw]
-    );
+    setSelectedKeyword((prev) => (prev === kw ? null : kw));
   };
   const clearFilters = () => {
     setSelectedCategory(null);
-    setSelectedKeywords([]);
+    setSelectedKeyword(null);
     setKeywordSearch('');
   };
 
@@ -375,7 +386,7 @@ export default function EventsPage() {
   const keywordsFiltered = keywordSearch
     ? keywords.filter((k) => k.toLowerCase().includes(keywordSearch.toLowerCase()))
     : keywords;
-  const hasActiveFilters = Boolean(selectedCategory) || selectedKeywords.length > 0;
+  const hasActiveFilters = Boolean(selectedCategory) || Boolean(selectedKeyword);
 
   return (
     <>
@@ -392,8 +403,8 @@ export default function EventsPage() {
       <main className="py-1">
         <div className="container flex flex-col lg:flex-row gap-8">
           {/* Sidebar: sticks and follows scroll; recent year on top */}
-          <aside className="lg:w-64 shrink-0 lg:self-start">
-            <div className="lg:sticky lg:top-24 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto space-y-6 rounded-xl border border-slate-200 bg-white/80 p-4 shadow-lg shadow-slate-200/80">
+          <aside ref={sidebarRef} className="lg:w-64 shrink-0 lg:self-start">
+            <div ref={sidebarBoxRef} className="lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:will-change-transform lg:transition-transform lg:duration-500 lg:ease-out motion-reduce:transition-none space-y-6 rounded-xl border border-slate-200 bg-white/80 p-4 shadow-lg shadow-slate-200/80">
               <div>
                 <h2 className="text-sm font-semibold uppercase tracking-wider text-slate-500 mb-2">
                   By year
@@ -447,7 +458,7 @@ export default function EventsPage() {
                       key={kw}
                       type="button"
                       onClick={() => toggleKeyword(kw)}
-                      className={`rounded bg-slate-200 px-2 py-0.5 text-xs font-medium text-slate-700 hover:bg-slate-300 transition-colors ${selectedKeywords.includes(kw) ? 'ring-2 ring-sky-500 ring-offset-1 bg-sky-100' : ''}`}
+                      className={`rounded bg-slate-200 px-2 py-0.5 text-xs font-medium text-slate-700 hover:bg-slate-300 transition-colors ${selectedKeyword === kw ? 'ring-2 ring-sky-500 ring-offset-1 bg-sky-100' : ''}`}
                     >
                       #{kw}
                     </button>

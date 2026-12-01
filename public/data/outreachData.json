@@ -7,9 +7,8 @@
     "end": "2026-11-05",
     "place": "Fira Barcelona Gran Via, Barcelona, Spain",
     "participants": "Professor Yoonjin Yoon, Keonhee Jang (Integrated M.S.-Ph.D candidate)",
-    "keyword": [
-      "Smart City Expo World Congress", "CAUS", "Smart City", "Urban Solutions"
-    ],
+    "hashtag": [],
+    "keywords": ["Smart City Expo World Congress", "CAUS", "Smart City", "Urban Solutions"],
     "desc": "Professor Yoonjin Yoon and Keonhee Jang attended the **Smart City Expo World Congress (SCEWC) 2026**, held at **Fira Barcelona Gran Via** in Barcelona, Spain. As one of the world's leading events on cities and urban innovation, the congress brought together city leaders, companies, and researchers to share the latest urban technologies and solutions. \n\n The visit was conducted as part of the **CAUS** project (GS E&C-KAIST Joint R&D on Urban AI Technologies for Future Cities) to survey the latest global trends in smart city and urban AI technologies. During the congress, they toured exhibitions showcasing urban data platforms, mobility, and AI-driven city services, and held meetings with leading companies such as **Dell** and **NVIDIA** to exchange insights on the future of urban intelligence.",
     "photos": [
       "/eventsImg/261102_SCEWC_1.jpg",
@@ -39,9 +38,8 @@
     "end": "2026-11-11",
     "place": "Rome, Italy",
     "participants": "Jeeyun Chang (M.S. candidate)",
-    "keyword": [
-      "CIKM", "LLM", "SUMO"
-    ],
+    "hashtag": [],
+    "keywords": ["CIKM", "LLM", "SUMO"],
     "desc": "M.S. candidate Jeeyun presented the work \"SUMO-SimQA: A Benchmark for LLM Cross-File Reasoning over Traffic Simulation Files\" (conducted with Ph.D. candidate Taeyoung Yun from SILAB and Ph.D. candidate Minwoo) at the ACM International Conference on Information and Knowledge Management (CIKM '26). The work introduces a benchmark that asks whether large language models can answer decision-relevant questions grounded in SUMO files, and evaluates a range of setups.",
     "photos": [
       "/eventsImg/261107_JC_CIKM1.jpg",
@@ -64,9 +62,8 @@
     "end": "2026-08-09",
     "place": "Hong Kong University of Science and Technology (Guangzhou) in Nansha, Guangzhou",
     "participants": "Professor Yoonjin Yoon, Minwoo Jeong (Research Associate), Keonhee Jang (Integrated M.S.-Ph.D candidate)",
-    "keyword": [
-      "Urban Intelligence", "AI of Cities"
-    ],
+    "hashtag": [],
+    "keywords": ["Urban Intelligence", "AI of Cities"],
     "desc":"Our lab attended **ICUSI 2026**, the 4th International Conference on Urban Science and Intelligence, held on August 8-9 at the **Hong Kong University of Science and Technology (Guangzhou) in Nansha, Guangzhou**. The conference was hosted by the Urban Governance and Design Thrust and the Computational Media and Arts Thrust at HKUST(GZ), together with the Department of Electronic Engineering at Tsinghua University and the Tsinghua-Meituan Joint Research Center for Smart Life. \n\n Professor Yoonjin Yoon was invited as a speaker and delivered a talk titled **\"AI of Cities, Cities of AI: Two Perspectives on the Future of Urban Intelligence,\"** joining the conference remotely via Zoom. \n\n Minwoo Jeong and Keonhee Jang traveled to Guangzhou to present their work on site. Minwoo Jeong presented \"AgentSUMO: An Agentic Framework for Interactive Simulation Scenario Generation via Large Language Models,\" and Keonhee Jang presented \"Transactions as Sensors: A City-Scale Framework for Monitoring Retail Heat Vulnerability in Seoul.\"",
     "photos": [
       "/eventsImg/260807_MJ_presentation.jpg",
@@ -84,10 +81,8 @@
     "end": "2026-06-25",
     "place": "International Convention Center Jeju (ICC Jeju)",
     "participants": "Professor Yoonjin Yoon, Namwoo Kim (Research Professor), Sungmin Sohn (Ph.D. candidate), Minwoo Jeong (Research Associate), Jeeyun Chang (M.S. candidate)",
-    "keyword": [
-      "Korea Computer Congress 2026 (KCC 2026)",
-      "urban challenges", "AI"
-    ],
+    "hashtag": [],
+    "keywords": ["Korea Computer Congress 2026 (KCC 2026)", "AI", "urban challenges"],
     "desc":"Our lab attended the **Urban AI Workshop**, held as part of the **Korea Computer Congress 2026 (KCC 2026)** and organized by the KAIST Urban AI Institute. \n\n As artificial intelligence reshapes the way cities are planned, managed, and operated, Urban AI has become a key technology for tackling problems that conventional approaches struggle to solve. The workshop was convened to share recent research in the field and to discuss where AI-powered urban systems are headed, bringing together researchers from artificial intelligence, transportation, urban systems, and data science. \n\n The topics covered LLM-based analysis of urban service accessibility, traffic simulation and decision support with large language models, multi-agent reinforcement learning for intelligent transportation systems, vision-language models for spatial reasoning and navigation, urban mobility and EV charging demand, temporal vision-language models for complex decision-making, and AI for resilient infrastructure and flood management. \n\n **Sungmin Sohn** and **Jeeyun Chang** presented our lab's work at the workshop, and both talks drew good questions from the audience. \n\n For our members, the day was a valuable chance to put our research in front of researchers working across very different fields, and to see how recent advances in Urban AI are being applied toward smarter, more sustainable cities.",
     "photos": [
       "/eventsImg/IMG_7325.jpg",
@@ -107,10 +102,8 @@
     "end": "2026-04-26",
     "place": "Korea International Exhibition Center (KINTEX) - Exhibition Center 1, Hall 4",
     "participants": "Professor Yoonjin Yoon, Namwoo Kim (Research Professor), Sungmin Sohn (Ph.D. candidate), Keonhee Jang (Integrated M.S.-Ph.D candidate), Youngwoo Kim (M.S. candidate), Minwoo Jeong (Research Associate)",
-    "keyword": [
-      "Urban Heat, Urban Sales",
-      "Korea Science Festival"
-    ],
+    "hashtag": [],
+    "keywords": ["Urban Heat, Urban Sales", "Korea Science Festival"],
     "desc":"The **2026 Korea Science Festival in Gyeonggi** was held at KINTEX under the theme *\"Imagination Becomes Everyday Life,\"* showcasing the nation's cutting-edge research and future technologies. Within this context, KAIST organized the \"Future Living Zone\" — five thematic interactive exhibitions on the frontier of AI and robotics, each curated by a different research team.\n\nOur laboratory was responsible for the **AI Data Zone**, presenting **\"Urban Heat, Urban Sales\"**, an exhibition examining how extreme temperature events reshape economic activity across the city. Combining a full year of climate data with district-level credit card transactions across Seoul, how heatwaves and cold snaps move through the city's commercial life was analyzed. The findings were presented through four connected components: a 3D map of Seoul paired with a sonification of over 300 million time-series observations; an in-house AI model projecting economic outcomes under progressive warming scenarios (+5°C, +10°C, and beyond); an interactive tool letting visitors compare any district's sales index across cold, mild, and heatwave regimes; and a large circular wall print mapping which districts and sectors prove most resilient, vulnerable, or unexpectedly responsive to climate shifts.\n\n### Special Talk: *A Stroll Through the AI City: Urban AI and the Future of Cities*\n\n![Special Talk: Urban AI and the Future of Cities](/eventsImg/20260424_talk.png)\n\nplace: KINTEX Exhibition Hall 1, Conference Room 206 (Hall A)\n\ntime: April 24 (Fri), 15:00–16:00\n\nAs part of the festival's accompanying program, our principal investigator Yoonjin Yoon, delivered a public talk on emerging applications of AI in urban climate economy.",
     "photos": [
       "/eventsImg/20260426_162706.jpg",
@@ -130,12 +123,8 @@
       "end": "2025-11-06",
       "place": "Minneapolis, Minnesota",
       "participants": "Minwoo Jeong (M.S. candidate)",
-      "keyword": [
-        "SIGSPATIAL",
-        "LLM",
-        "Agent",
-        "SUMO"
-      ],
+      "hashtag": [],
+      "keywords": ["SIGSPATIAL", "LLM", "Agent", "SUMO"],
       "desc": "M.S. candidate Minwoo presented the work \"Speak to Simulate: An LLM-Guided Agentic Framework for Traffic Simulation in SUMO,\" conducted with M.S. candidate Jeeyun, at the ACM SIGSPATIAL International Workshop on GeoSpatial Simulation (GeoSIM'25). The work has also been selected for the Association for Computing Machinery (ACM) Showcase on Kudos.",
       "photos": [
         "/eventsImg/IMG_6793.jpg",
@@ -158,11 +147,8 @@
       "end": "2025-10-23",
       "place": "Honolulu, Hawaii",
       "participants": "Juneyoung Ro (M.S. candidate)",
-      "keyword": [
-        "ICCV",
-        "Vision",
-        "VLM"
-      ],
+      "hashtag": [],
+      "keywords": ["ICCV", "Vision", "VLM"],
       "desc": "M.S. student Juneyoung attended ICCV 2025 and presented the work \"How Well do Vision-Language Models Understand Cities? A Comparative Study on Spatial Reasoning from Street-View Images\" (conducted with Postdoc researcher Namwoo) at the ICCV Workshop on Multimodal Reasoning and Slow Thinking in Large Model Era: Towards System 2 and Beyond (MARS2). The work investigated how spatially complex urban scenes can be understood through general-purpose VLMs and whether domain-specific fine-tuning can close the gap.",
       "photos": [
         "/eventsImg/IMG_0749.jpeg",
@@ -186,9 +172,8 @@
       "end": "2025-10-02",
       "place": "Convention and Exhibition Center (COEX)",
       "participants": "Professor Yoonjin Yoon, Namwoo Kim (Postdoc Researcher), YoungJoun Park, Juneyoung Ro (M.S. candidate), Keonhee Jang (Integrated M.S.-Ph.D candidate), Seokwoo Yun",
-      "keyword": [
-        "Urban Heat, Urban Sales"
-      ],
+      "hashtag": [],
+      "keywords": ["Urban Heat, Urban Sales"],
       "desc": "Our laboratory collaborated with the *MIT Senseable City Lab* at **Smart Life Week 2025**, presenting two exhibitions — \"Urban Heat, Urban Sales\" and \"Feeling Nature\" — centered on urban climate, citizens' daily lives, and climate resilience.\n\nBased on credit card transaction data from 426 administrative districts in Seoul, covering 96 business sectors over 365 days, we quantitatively analyzed how climate factors such as temperature and humidity affect small business owners' sales and sustainability. Using artificial intelligence, we modeled sales patterns by region and industry under climate stress conditions such as heatwaves and heavy rainfall, and visualized the results as an \"Urban Resilience\" index.",
       "photos": [
         "/eventsImg/IMG_0227.jpg",
@@ -205,10 +190,8 @@
       "end": "2025-09-05",
       "place": "Daegu",
       "participants": "Minwoo Jeong (M.S. candidate)",
-      "keyword": [
-        "K-DS",
-        "Award"
-      ],
+      "hashtag": ["Award"],
+      "keywords": ["K-DS"],
       "desc": "M.S. candidate Minwoo presented his work at K-DS conference and won the Best Paper Award.",
       "photos": [
         "/eventsImg/IMG_5532.jpg",
@@ -225,9 +208,8 @@
       "end": "2025-07-17",
       "place": "KAIST",
       "participants": "Professors, leaders, students participating in CAUS",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "desc": "CAUS workshop was held to present the first-year achievements of CAUS and to share the research progress of each lab.",
       "photos": [
         "/eventsImg/caus250617.jpg"
@@ -242,11 +224,8 @@
       "end": "2025-06-16",
       "place": "KAIST",
       "participants": "Professor Yoonjin Yoon, Professor Uichin Lee, students",
-      "keyword": [
-        "CAUS",
-        "Monthly",
-        "Seminar"
-      ],
+      "hashtag": ["Monthly", "Seminar"],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(0).jpg",
         "/eventsImg/unnamed(1).jpg"
@@ -261,10 +240,8 @@
       "end": "2025-05-21",
       "place": "GLAD Hotel (Yeouido)",
       "participants": "Namwoo Kim (Postdoc Researcher), Sungmin Sohn (Ph.D. candidate), Minwoo Jeong (M.S. candidate)",
-      "keyword": [
-        "INFORMS",
-        "TSL"
-      ],
+      "hashtag": [],
+      "keywords": ["INFORMS", "TSL"],
       "photos": [
         "/eventsImg/unnamed(2).jpg",
         "/eventsImg/unnamed(3).jpg"
@@ -279,11 +256,8 @@
       "end": "2025-05-13",
       "place": "KAIST",
       "participants": "Professor Yoonjin Yoon, Professor Ilchul Moon, Professor Taesik Lee, Professor Minjoon Seo, Professor Changhyun Kwon, Professor Dongman Lee, students",
-      "keyword": [
-        "CAUS",
-        "Monthly",
-        "Seminar"
-      ],
+      "hashtag": ["Monthly", "Seminar"],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(4).jpg",
         "/eventsImg/unnamed(5).jpg"
@@ -298,10 +272,8 @@
       "end": "2025-03-18",
       "place": "KAIST",
       "participants": "Professor Yoonjin Yoon, Professor Amy Kim, CEE students",
-      "keyword": [
-        "CEE",
-        "Seminar"
-      ],
+      "hashtag": ["Seminar"],
+      "keywords": ["CEE"],
       "desc": "*Amy M. Kim* is a Professor of Civil Engineering at the University of British Columbia in Vancouver, \non the traditional territories of the Musqueam people. \nWith the members of her lab, **UBC Multimodal Mobility Systems**, she investigates how long-distance transportation systems perform in connecting people across large geographies, particularly amid disruptions \ncaused by natural hazards and other climate change-induced events.\n\nHer work aims to support infrastructure and operational decision-making for climate change adaptation and emergency planning, and to train values-driven, community-minded practitioners and researchers.  \n\n*- BASc in Civil Engineering, University of Waterloo*\n\n*- MS and PhD, University of California, Berkeley*\n\n*- Professional experience in transportation consulting in California and BC*\n",
       "photos": [
         "/eventsImg/unnamed(6).png"
@@ -317,10 +289,8 @@
       "end": "2025-03-09",
       "place": "Dongdaemun Design Plaza (DDP)",
       "participants": "Professor Yoonjin Yoon, Professor Carlo Ratti (Director of MIT Senseable City Lab), Professor Song Chong (Dean of KAIST Graduate School of AI), Mangi Kim (President of Seoul AI Foundation), Seyun Kim (Research Professor), Minwoo Jeong (M.S. candidate), Juneyoung Ro (M.S. candidate)",
-      "keyword": [
-        "AI",
-        "Festa"
-      ],
+      "hashtag": ["Festa"],
+      "keywords": ["AI"],
       "photos": [
         "/eventsImg/unnamed(7).jpg",
         "/eventsImg/unnamed(8).jpg",
@@ -338,9 +308,8 @@
       "end": "2025-01-14",
       "place": "Stanford University",
       "participants": "Professors, leaders, students participating in CAUS",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(12).jpg",
         "/eventsImg/unnamed(13).jpg",
@@ -358,9 +327,8 @@
       "end": "2025-01-09",
       "place": "Washington D.C.",
       "participants": "Seyun Kim (Research Professor), Sungmin Sohn (Ph.D. candidate), Donghyun Yoon (Ph.D. candidate), Minwoo Jeong (M.S. candidate)",
-      "keyword": [
-        "TRB"
-      ],
+      "hashtag": [],
+      "keywords": ["TRB"],
       "photos": [
         "/eventsImg/unnamed(17).jpg",
         "/eventsImg/unnamed(18).jpg",
@@ -378,9 +346,8 @@
       "end": "2024-12-12",
       "place": "",
       "participants": "Prof. Changhyun Kwon, Prof. Yoonjin Yoon, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(22).jpg"
       ],
@@ -395,9 +362,8 @@
       "end": "2024-11-27",
       "place": "",
       "participants": "Prof. Minjoon Seo, Prof. Yoonjin Yoon, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "speaker": "Prof. Minjoon Seo",
       "time": "11:00 am KST"
     },
@@ -409,9 +375,8 @@
       "end": "2024-11-26",
       "place": "",
       "participants": "Prof. Taesik Lee, Prof. Yoonjin Yoon, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "speaker": "Prof. Taesik Lee",
       "time": "17:00 pm KST"
     },
@@ -423,9 +388,8 @@
       "end": "2024-11-15",
       "place": "",
       "participants": "Prof. Yoonjin Yoon, Prof. Dongman Lee, Prof. Jinkyoo Park, Prof. Changhyun Kwon, Prof. Taesik Lee, Dr. Seonghoon Kim (CTO at Motov), students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(23).png",
         "/eventsImg/unnamed(24).png",
@@ -441,10 +405,8 @@
       "end": "2024-11-13",
       "place": "Seoul National University Samsung Convention Center",
       "participants": "Donghyun Yoon (Ph.D. candidate), Sungmin Sohn (Ph.D. candidate), Juneyoung Ro (M.S. candidate), Seungro Lee (M.S. candidate)",
-      "keyword": [
-        "K-DS",
-        "Hackathon"
-      ],
+      "hashtag": ["Hackathon"],
+      "keywords": ["K-DS"],
       "photos": [
         "/eventsImg/unnamed(26).jpg",
         "/eventsImg/unnamed(27).jpg",
@@ -461,9 +423,8 @@
       "end": "2024-11-08",
       "place": "Korea Aerospace University",
       "participants": "Prof. Yoonjin Yoon, Seyun Kim (Research Professor), Namwoo Kim (PostDoc Researcher), Sungmin Sohn (Ph.D. candidate), Donghyun Yoon (Ph.D. candidate)",
-      "keyword": [
-        "한국경영과학회"
-      ],
+      "hashtag": [],
+      "keywords": ["한국경영과학회"],
       "photos": [
         "/eventsImg/unnamed(29).jpg",
         "/eventsImg/unnamed(30).jpg",
@@ -481,9 +442,8 @@
       "end": "2024-11-04",
       "place": "",
       "participants": "Prof. Changhyun Kwon, Prof. Seyun Kim, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(34).jpg"
       ],
@@ -498,9 +458,8 @@
       "end": "2024-10-29",
       "place": "",
       "participants": "Prof. Yoonjin Yoon, Prof. Changhyun Kwon, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(35).jpg"
       ],
@@ -515,9 +474,8 @@
       "end": "2024-10-16",
       "place": "Ramada Plaza Hotel, Jeju Island",
       "participants": "Juneyoung Ro (M.S. Candidate)",
-      "keyword": [
-        "ICTC"
-      ],
+      "hashtag": [],
+      "keywords": ["ICTC"],
       "photos": [
         "/eventsImg/unnamed(36).jpg",
         "/eventsImg/unnamed(37).jpg",
@@ -534,9 +492,8 @@
       "end": "2024-10-02",
       "place": "",
       "participants": "Prof. Dongman Lee, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "speaker": "Prof. Dongman Lee",
       "time": "14:00 pm KST"
     },
@@ -548,9 +505,8 @@
       "end": "2024-09-25",
       "place": "",
       "participants": "Prof. Yoonjin Yoon, Prof. Changhyun Kwon, Prof. Seyun Kim, Prof. Dongman Lee, Prof. Minjoon Seo",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(40).jpg"
       ],
@@ -564,9 +520,8 @@
       "end": "2024-09-11",
       "place": "",
       "participants": "Prof. Yoonjin Yoon, Prof. Taesik Lee, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(41).jpg"
       ],
@@ -581,9 +536,8 @@
       "end": "2024-09-06",
       "place": "한국도로공사 (Korea Expressway Corporation)",
       "participants": "Donghyun Yoon (Ph.D. candidate), Minwoo Jeong (M.S. candidate)",
-      "keyword": [
-        "한국도로공사"
-      ],
+      "hashtag": [],
+      "keywords": ["한국도로공사"],
       "photos": [
         "/eventsImg/unnamed(42).jpg",
         "/eventsImg/unnamed(43).jpg"
@@ -599,9 +553,8 @@
       "end": "2024-09-04",
       "place": "",
       "participants": "Prof. Yoonjin Yoon, Prof. Changhyun Kwon, Prof. Taesik Lee, Prof. Dongman Lee, Prof. Jinkyoo Park, Prof. Minjoon Seo",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(44).jpg",
         "/eventsImg/unnamed(45).jpg"
@@ -615,9 +568,8 @@
       "start": "2024-08-22",
       "end": "2024-08-22",
       "place": "",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(46).jpg",
         "/eventsImg/unnamed(47).jpg",
@@ -633,9 +585,8 @@
       "end": "2024-07-31",
       "place": "(zoom)",
       "participants": "Prof. Changhyun Kwon, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "speaker": "Prof. Changhyun Kwon",
       "time": "13:00 pm KST"
     },
@@ -647,9 +598,8 @@
       "end": "2024-07-23",
       "place": "",
       "participants": "Prof. Dongman Lee, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "speaker": "Prof. Dongman Lee",
       "time": "10:00 am KST"
     },
@@ -661,9 +611,8 @@
       "end": "2024-07-19",
       "place": "(zoom)",
       "participants": "Prof. Minjoon Seo, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "speaker": "Prof. Minjoon Seo",
       "time": "14:00 pm KST"
     },
@@ -675,9 +624,8 @@
       "end": "2024-07-10",
       "place": "",
       "participants": "Prof. Taesik Lee, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "speaker": "Prof. Taesik Lee",
       "time": "13:00 pm KST"
     },
@@ -689,9 +637,8 @@
       "end": "2024-06-21",
       "place": "",
       "participants": "Prof. Yoonjin Yoon, Prof. Changhyun Kwon, GS, students",
-      "keyword": [
-        "CAUS"
-      ],
+      "hashtag": [],
+      "keywords": ["CAUS"],
       "photos": [
         "/eventsImg/unnamed(49).jpg"
       ],
@@ -705,10 +652,8 @@
       "end": "2024-04-22",
       "place": "",
       "participants": "Prof. Jinkyoo Park, Prof. Minjoon Seo, Speaker: Yuyol Shin (Ph.D, Postdoctoral Researcher, KAIST)",
-      "keyword": [
-        "traffic",
-        "forecasting"
-      ],
+      "hashtag": [],
+      "keywords": ["traffic", "forecasting"],
       "photos": [
         "/eventsImg/unnamed(50).jpg"
       ],
@@ -723,10 +668,8 @@
       "end": "2024-03-21",
       "place": "",
       "participants": "Speaker: Prof. Kincho Law, Professor of Civil and Environmental Engineering, Stanford University",
-      "keyword": [
-        "civil",
-        "infrastructures"
-      ],
+      "hashtag": [],
+      "keywords": ["civil", "infrastructure"],
       "desc": "**Talk:** Cyber Physical System for Civil Infrastructures",
       "photos": [
         "/eventsImg/unnamed(51).jpg",
@@ -745,12 +688,8 @@
       "end": "2023-12-08",
       "place": "",
       "participants": "Speaker: Prof. Dongman Lee, Provost and Executive Vice President, KAIST; Professor, School of Computing, KAIST",
-      "keyword": [
-        "Human",
-        "flows",
-        "Urban",
-        "space"
-      ],
+      "hashtag": [],
+      "keywords": ["Human", "Urban", "flows", "space"],
       "desc": "Understanding Urban State Changes via Human Flow Analysis",
       "photos": [
         "/eventsImg/unnamed(55).png"
@@ -766,11 +705,8 @@
       "end": "2023-12-01",
       "place": "",
       "participants": "Speaker: Prof. Daniel Vignon, Assistant Professor, Civil and Urban Engineering, NYU",
-      "keyword": [
-        "mobility",
-        "policy",
-        "economics"
-      ],
+      "hashtag": [],
+      "keywords": ["mobility", "policy", "economics"],
       "desc": "Safety, Liability, and Insurance Markets in the Age of Automated Driving",
       "youtube": "https://www.youtube-nocookie.com/embed/D18TnNnS3J0?si=UrcX5zxZD-tLeENU",
       "speaker": "Prof. Daniel Vignon",
@@ -784,10 +720,8 @@
       "end": "2023-11-24",
       "place": "",
       "participants": "Speaker: Prof. Lisa Lim, Assistant Professor, Civil and Environmental Engineering, KAIST",
-      "keyword": [
-        "design",
-        "health"
-      ],
+      "hashtag": [],
+      "keywords": ["design", "health"],
       "desc": "Improving Health through Design of Cities and Buildings",
       "youtube": "https://www.youtube-nocookie.com/embed/kHNgVpuIa7A?si=NUBGw3hZEnLuhkyY",
       "speaker": "Prof. Lisa Lim",
@@ -801,13 +735,8 @@
       "end": "2023-11-17",
       "place": "",
       "participants": "Speaker: Dr. Boyeong Hong, Associate Research Scholar, NYU Marron Institute of Urban Management; Adjunct Professor, Columbia University",
-      "keyword": [
-        "mobility",
-        "climatechange",
-        "health",
-        "policy",
-        "inequality"
-      ],
+      "hashtag": [],
+      "keywords": ["mobility", "climate change", "health", "policy", "inequality"],
       "desc": "Responsible and Responsive City - The Next Phase of Urban Planning",
       "photos": [
         "/eventsImg/unnamed(56).png"
@@ -823,10 +752,8 @@
       "end": "2023-11-10",
       "place": "",
       "participants": "Speaker: Prof. Jihee Kim, Associate Professor, School of Business and Technology Management, KAIST",
-      "keyword": [
-        "economic",
-        "development"
-      ],
+      "hashtag": [],
+      "keywords": ["economics", "development"],
       "desc": "A Human-machine Collaborative Approach Measures Economic Development Using Satellite Imagery",
       "youtube": "https://www.youtube-nocookie.com/embed/CZH92bvJwcc?si=S_MLoFMdZHeAwd1A",
       "speaker": "Prof. Jihee Kim",
