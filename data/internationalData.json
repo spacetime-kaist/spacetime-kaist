@@ -1,5 +1,43 @@
 [
   {
+    "id": "i77",
+    "slug": "intl2027-agentsumo-agentic-framework-interactive",
+    "title": "AgentSUMO: An Agentic Framework for Interactive Simulation Scenario Generation in SUMO via Large Language Models",
+    "authors": "M. Jeong, J. Chang, Y. Yoon",
+    "conference": "106th TRB Annual Meeting",
+    "date": "2027",
+    "href": "",
+    "keywords": ["LLM", "agent", "SUMO", "traffic simulation"]
+  },
+  {
+    "id": "i76",
+    "slug": "intl2027-when-old-new-aging",
+    "title": "When Old Is New: Can Aging Transportation Infrastructure Provide the Perfect Implementation Spots for Regional Air Mobility?",
+    "authors": "D. Yoon, S. Kim, Y. Yoon",
+    "conference": "106th TRB Annual Meeting",
+    "date": "2027",
+    "href": "",
+    "keywords": ["RAM", "vertiport", "infrastructure"],
+    "images": [
+      "/researchImg/TRB2027_RAM_concept.png"
+    ],
+    "abstract": "**Objectives:** The contraction of legacy public transit networks, particularly intercity bus systems, necessitates structural interventions to sustain regional connectivity. This study proposes a methodological framework to integrate Regional Air Mobility (RAM) into aging ground transportation infrastructure through the adaptive reuse of stranded transit facilities, operated as a public demand-responsive service rather than a premium air-taxi product.\n\n**Methods:** Utilizing complex network theory and General Transit Feed Specification (GTFS) data, a multistage topology optimization process is developed. The framework employs consensus clustering based on the Leiden algorithm and centrality profiling (PageRank and HITS) to objectively identify structural vulnerabilities and designate legacy terminals as regional RAM hubs. A demand-responsive transit (DRT) RAM overlay is generated to bridge identified peripheral nodes with the central network. The framework is demonstrated on the South Korean intercity bus network across 110 experimental scenarios.\n\n**Findings:** Under the selected configuration (α = 0.8, PageRank, 30% inclusion), 404 aerial links reduce the effective network diameter from 3 to 2 and average travel time by 46%, a topological upper bound that remains at 43% after screening out metropolitan-rail satellite nodes. Across the 110-scenario space, reductions reach up to 54%. Furthermore, the augmented multimodal network exhibits enhanced structural robustness against targeted node disruptions, delaying fragmentation under the sequential removal of critical hubs.\n\n**Novelty:** This work reframes decommissioned transit terminals as strategically located stranded assets and provides a transferable, data-driven topology optimization procedure for converting them into vertiports that anchor a public demand-responsive RAM overlay.\n\n**Practical Applications:** The findings support the feasibility of retrofitting existing transport nodes as vertiports, providing regional planners with a decision-support tool for deploying scalable and resilient aerial mobility systems while circumventing the prohibitive capital costs of greenfield vertiport development."
+  },
+  {
+    "id": "10.1145/3799682.3839980",
+    "slug": "intl2026-sumo-simqa-benchmark-llm",
+    "title": "SUMO-SimQA: A Benchmark for LLM Cross-File Reasoning over Traffic Simulation Files",
+    "authors": "J. Chang*, T. Yun*, M. Jeong, J. Park, Y. Yoon",
+    "conference": "CIKM '26: 35th ACM International Conference on Information and Knowledge Management (Short Paper)",
+    "date": "2026",
+    "href": "https://doi.org/10.1145/3799682.3839980",
+    "keywords": ["LLM", "benchmark", "SUMO", "traffic simulation"],
+    "images": [
+      "/researchImg/CIKM2026_SUMO-SimQA_overview.png"
+    ],
+    "abstract": "SUMO (Simulation of Urban MObility) is a widely used open-source traffic simulator for urban mobility research, operations, and planning. While recent work has integrated SUMO with large language models (LLMs) to automate scenario generation and result interpretation, a fundamental question remains unanswered: can LLMs answer decision-relevant questions grounded in SUMO simulation files? This setting is uniquely challenging because most practitioner questions require integrating evidence across multiple files, and even a single log file can exceed the context window of current LLMs. To answer this question, we introduce SUMO-SimQA, a benchmark designed to evaluate LLM reasoning over SUMO simulation files. SUMO-SimQA comprises 480 questions that span five SUMO file types and three traffic networks, organized into three levels of reasoning complexity (retrieval, reasoning, and cross-file reasoning). We find that naive approaches fail substantially on cross-file reasoning tasks, revealing a critical gap in existing LLM-SUMO pipelines. To address this challenge, we propose Plan-Execute-Revise (PER), adapting planning and iterative revision to the large, cross-file setting of SUMO-based traffic QA. PER improves accuracy on the hardest cross-file reasoning tasks over ReAct-based approaches (56.0%→82.0%), demonstrating that structured reasoning strategies are essential for reliable performance on these tasks. Our benchmark and code are available on [GitHub (link)](https://github.com/urban-ai-institute/kra34-sumo-llm-qa-benchmark)."
+  },
+  {
     "id": "10.1145/3764921.3770151",
     "slug": "intl2025-speak-simulate-llmguided-agentic",
     "title": "Speak to Simulate: An LLM-Guided Agentic Framework for Traffic Simulation in SUMO",

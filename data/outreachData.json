@@ -1,5 +1,62 @@
 [
    {
+    "id": "20261103",
+    "title": "Smart City Expo World Congress 2026 in Barcelona",
+    "category": "exhibition",
+    "start": "2026-11-03",
+    "end": "2026-11-05",
+    "place": "Fira Barcelona Gran Via, Barcelona, Spain",
+    "participants": "Professor Yoonjin Yoon, Keonhee Jang (Integrated M.S.-Ph.D candidate)",
+    "keyword": [
+      "Smart City Expo World Congress", "CAUS", "Smart City", "Urban Solutions"
+    ],
+    "desc": "Professor Yoonjin Yoon and Keonhee Jang attended the **Smart City Expo World Congress (SCEWC) 2026**, held at **Fira Barcelona Gran Via** in Barcelona, Spain. As one of the world's leading events on cities and urban innovation, the congress brought together city leaders, companies, and researchers to share the latest urban technologies and solutions. \n\n The visit was conducted as part of the **CAUS** project (GS E&C-KAIST Joint R&D on Urban AI Technologies for Future Cities) to survey the latest global trends in smart city and urban AI technologies. During the congress, they toured exhibitions showcasing urban data platforms, mobility, and AI-driven city services, and held meetings with leading companies such as **Dell** and **NVIDIA** to exchange insights on the future of urban intelligence.",
+    "photos": [
+      "/eventsImg/261102_SCEWC_1.jpg",
+      "/eventsImg/261102_SCEWC_2.jpg",
+      "/eventsImg/261102_SCEWC_3.jpg",
+      "/eventsImg/261102_SCEWC_4.jpg",
+      "/eventsImg/261102_SCEWC_5.jpg",
+      "/eventsImg/261102_SCEWC_6.jpg",
+      "/eventsImg/261102_SCEWC_7.jpg",
+      "/eventsImg/261102_SCEWC_8.jpg",
+      "/eventsImg/261102_SCEWC_9.jpg"
+    ],
+    "links": [
+      {
+        "label": "Event",
+        "source": "Smart City Expo World Congress",
+        "href": "https://www.smartcityexpo.com/"
+      }
+    ],
+    "time": ""
+  },
+   {
+    "id": "20261107",
+    "title": "Presentation at CIKM 2026",
+    "category": "conference",
+    "start": "2026-11-07",
+    "end": "2026-11-11",
+    "place": "Rome, Italy",
+    "participants": "Jeeyun Chang (M.S. candidate)",
+    "keyword": [
+      "CIKM", "LLM", "SUMO"
+    ],
+    "desc": "M.S. candidate Jeeyun presented the work \"SUMO-SimQA: A Benchmark for LLM Cross-File Reasoning over Traffic Simulation Files\" (conducted with Ph.D. candidate Taeyoung Yun from SILAB and Ph.D. candidate Minwoo) at the ACM International Conference on Information and Knowledge Management (CIKM '26). The work introduces a benchmark that asks whether large language models can answer decision-relevant questions grounded in SUMO files, and evaluates a range of setups.",
+    "photos": [
+      "/eventsImg/261107_JC_CIKM1.jpg",
+      "/eventsImg/261107_JC_CIKM2.jpg"
+    ],
+    "links": [
+      {
+        "label": "Publication",
+        "source": "ACM DL",
+        "href": "https://doi.org/10.1145/3799682.3839980"
+      }
+    ],
+    "time": ""
+  },
+   {
     "id": "20260808",
     "title": "ICUSI 2026 in Guangzhou",
     "category": "conference",
