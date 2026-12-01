@@ -31,7 +31,7 @@
     "conference": "2022 춘계공동학술대회(한국경영과학회, 대한산업공학회)",
     "date": "2022",
     "href": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE11084371",
-    "keywords": ["mobility", "road safety", "urban computing"],
+    "keywords": ["mobility", "accessibility", "urban computing"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -79,7 +79,7 @@
     "conference": "2020 한국추계경영과학회",
     "date": "2020",
     "href": "https://koasas.kaist.ac.kr/handle/10203/279805",
-    "keywords": ["UAM", "airspace", "GNN"],
+    "keywords": ["UAM", "airspace", "network analysis"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -91,7 +91,7 @@
     "conference": "한국경영과학회 추계학술대회",
     "date": "2017",
     "href": "https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE07272879",
-    "keywords": ["UAV", "safety", "autonomous driving"],
+    "keywords": ["UAV", "safety", "collision avoidance"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -175,7 +175,7 @@
     "conference": "춘계공동학술대회(대한산업공학회, 한국경영과학회, 한국시뮬레이션학회) ",
     "date": "2017",
     "href": "https://koasas.kaist.ac.kr/handle/10203/223812",
-    "keywords": ["UAV", "safety", "autonomous driving"],
+    "keywords": ["UAV", "safety", "collision avoidance"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -211,7 +211,7 @@
     "conference": "The 72th Conference of Korean Society of Transportation",
     "date": "2015",
     "href": "https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE06278154",
-    "keywords": ["autonomous driving", "simulation", "infrastructure"],
+    "keywords": ["logistics", "simulation", "infrastructure"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
