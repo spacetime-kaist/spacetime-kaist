@@ -33,6 +33,8 @@ const RESEARCH_RELATED = {
     { data: 'publications',  id: 9 }
   ],
   'urban-simulation': [
+    { data: 'international', id: 'i77' },
+    { data: 'international', id: '10.1145/3799682.3839980' },
     { data: 'international', id: '10.1145/3764921.3770151' },
     { data: 'outreach', id: '20251103' },
   ],
