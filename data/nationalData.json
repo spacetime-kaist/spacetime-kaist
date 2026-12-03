@@ -163,7 +163,7 @@
     "conference": "춘계공동학술대회(대한산업공학회, 한국경영과학회, 한국시뮬레이션학회) ",
     "date": "2017",
     "href": "https://koasas.kaist.ac.kr/handle/10203/223809",
-    "keywords": ["mobility", "safety", "urban computing"],
+    "keywords": ["emergency medical services", "accessibility"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -187,7 +187,7 @@
     "conference": "춘계공동학술대회(대한산업공학회, 한국경영과학회, 한국시뮬레이션학회) ",
     "date": "2017",
     "href": "https://koasas.kaist.ac.kr/handle/10203/223810",
-    "keywords": ["mobility", "safety", "urban computing"],
+    "keywords": ["emergency medical services", "accessibility"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -211,7 +211,7 @@
     "conference": "The 72th Conference of Korean Society of Transportation",
     "date": "2015",
     "href": "https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE06278154",
-    "keywords": ["logistics", "simulation", "infrastructure"],
+    "keywords": ["logistics", "simulation", "traffic control"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -235,7 +235,7 @@
     "conference": "The 72th Conference of Korean Society of Transportation",
     "date": "2015",
     "href": "https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE07499441",
-    "keywords": ["mobility", "safety", "urban computing"],
+    "keywords": ["emergency medical services", "service coverage"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -247,7 +247,7 @@
     "conference": "The 72th Conference of Korean Society of Transportation",
     "date": "2015",
     "href": "https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE07499450",
-    "keywords": ["aviation", "safety", "air traffic"],
+    "keywords": ["aviation", "safety"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   }
