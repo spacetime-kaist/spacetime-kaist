@@ -290,7 +290,7 @@
     "conference": "ICRAT(International Conference on Research in Air Transportation) Doctoral Symposium",
     "date": "2020",
     "href": "https://koasas.kaist.ac.kr/handle/10203/279308",
-    "keywords": ["air traffic", "network analysis", "topological data analysis (TDA)"],
+    "keywords": ["aviation", "network analysis", "topological data analysis (TDA)"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -350,7 +350,7 @@
     "conference": "The 32nd KKHTCNN Symposium",
     "date": "2019",
     "href": "https://koasas.kaist.ac.kr/handle/10203/269037",
-    "keywords": ["air traffic", "network analysis", "aviation"],
+    "keywords": ["aviation", "network analysis"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -386,7 +386,7 @@
     "conference": "The 23rd ATRS(Aviation Transport Research Society) World Conference",
     "date": "2019",
     "href": "https://koasas.kaist.ac.kr/handle/10203/270453",
-    "keywords": ["air traffic", "network analysis", "aviation"],
+    "keywords": ["aviation", "network analysis"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -422,7 +422,7 @@
     "conference": "The 31st KKHTCNN Symposium",
     "date": "2018",
     "href": "https://koasas.kaist.ac.kr/handle/10203/247756",
-    "keywords": ["air traffic", "network analysis", "topological data analysis (TDA)"],
+    "keywords": ["aviation", "network analysis", "topological data analysis (TDA)"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -470,7 +470,7 @@
     "conference": "Transportation Research Board",
     "date": "2018",
     "href": "https://trid.trb.org/View/1496035",
-    "keywords": ["aviation", "safety", "air traffic"],
+    "keywords": ["aviation", "safety"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -541,7 +541,7 @@
     "conference": "International Federation of Operational Research Societies(IFORS)",
     "date": "2017",
     "href": "https://koasas.kaist.ac.kr/handle/10203/225543",
-    "keywords": ["safety", "mobility", "urban computing"],
+    "keywords": ["emergency medical services"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -577,7 +577,7 @@
     "conference": "The 29th KKHTCNN Symposium",
     "date": "2016",
     "href": "https://koasas.kaist.ac.kr/handle/10203/222530",
-    "keywords": ["air traffic", "aviation", "airspace"],
+    "keywords": ["air traffic management", "aviation", "airspace"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -613,7 +613,7 @@
     "conference": "AIP Conference Proceedings",
     "date": "2016",
     "href": "https://pubs.aip.org/aip/acp/article-abstract/1790/1/150027/577261",
-    "keywords": ["logistics", "simulation", "infrastructure"],
+    "keywords": ["logistics", "simulation", "traffic control"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -635,7 +635,7 @@
     "authors": "Y. Noh, Y. Yoon",
     "conference": "INFORMS 2016",
     "href": "https://pubs.aip.org/aip/acp/article-abstract/1790/1/150027/577261",
-    "keywords": ["logistics", "simulation", "infrastructure"],
+    "keywords": ["logistics", "simulation", "traffic control"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -658,7 +658,7 @@
     "conference": "International Conference on Research in Air Transportation",
     "date": "2016",
     "href": "https://www.researchgate.net/publication/309819071_A_Quantitative_Approach_to_the_influence_on_the_South_Korean_Air_Transportation_System_in_the_Event_of_Volcanic_Ash_Dispersal",
-    "keywords": ["air traffic", "aviation", "safety"],
+    "keywords": ["aviation", "disasters and hazards", "air traffic management"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -670,7 +670,7 @@
     "conference": "IEEE ITSC (Intelligent Transportation Systems Conference)",
     "date": "2015",
     "href": "https://ieeexplore.ieee.org/abstract/document/7313322/",
-    "keywords": ["mobility", "safety", "urban computing"],
+    "keywords": ["emergency medical services", "service coverage"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -682,7 +682,7 @@
     "conference": "Transport Research Board",
     "date": "2015",
     "href": "https://trid.trb.org/View/1337419",
-    "keywords": ["air traffic", "aviation", "safety"],
+    "keywords": ["aviation", "disasters and hazards", "air traffic management"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -754,7 +754,7 @@
     "conference": "ASCE workshop on computing in civil engineering",
     "date": "2013",
     "href": "https://ascelibrary.org/doi/abs/10.1061/9780784413029.020",
-    "keywords": ["infrastructure", "network analysis", "transit"],
+    "keywords": ["disasters and hazards", "failure analysis", "investments", "critical links"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -789,7 +789,7 @@
     "authors": "​K. Kim, J. Lee, Y. Yoon",
     "conference": "INFORMS 2013",
     "href": "https://koasas.kaist.ac.kr/handle/10203/257158",
-    "keywords": ["infrastructure", "network analysis", "transit"],
+    "keywords": ["disasters and hazards", "critical links", "transit"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -833,7 +833,7 @@
     "authors": "J. Lee, Y. Yoon",
     "conference": "INFORMS 2013",
     "href": "https://koasas.kaist.ac.kr/handle/10203/194908",
-    "keywords": ["aviation", "safety", "infrastructure"],
+    "keywords": ["aviation", "disasters and hazards"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -845,7 +845,7 @@
     "conference": "International Conference on Research in Air Transportation",
     "date": "2012",
     "href": "https://koasas.kaist.ac.kr/handle/10203/171350",
-    "keywords": ["air traffic", "aviation", "optimization"],
+    "keywords": ["air traffic management", "aviation", "optimization"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -857,7 +857,7 @@
     "conference": "International Symposium on Transportation and Traffic Theory",
     "date": "2012",
     "href": "https://www.sciencedirect.com/science/article/pii/S1366554511000640",
-    "keywords": ["air traffic", "aviation", "optimization"],
+    "keywords": ["air traffic management", "aviation", "optimization"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -869,7 +869,7 @@
     "conference": "International Conference on Research in Air Transportation",
     "date": "2010",
     "href": "https://koasas.kaist.ac.kr/handle/10203/187616",
-    "keywords": ["air traffic", "aviation", "optimization"],
+    "keywords": ["air traffic management", "aviation", "optimization"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -880,7 +880,7 @@
     "authors": "S. Tak, Y. Yoon",
     "conference": "INFORMS 2012",
     "href": "https://koasas.kaist.ac.kr/handle/10203/171351",
-    "keywords": ["infrastructure", "network analysis", "safety"],
+    "keywords": ["disasters and hazards", "vulnerability", "network analysis"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -902,7 +902,7 @@
     "authors": "Y. Yoon, M. Hansen",
     "conference": "INFORMS 2012",
     "href": "https://koasas.kaist.ac.kr/handle/10203/171350",
-    "keywords": ["air traffic", "aviation", "optimization"],
+    "keywords": ["air traffic management", "aviation", "optimization"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -914,7 +914,7 @@
     "conference": "INFORMS 2009",
     "date": "2008",
     "href": "https://koasas.kaist.ac.kr/handle/10203/260349",
-    "keywords": ["air traffic", "aviation", "optimization"],
+    "keywords": ["air traffic management", "aviation", "optimization"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -926,7 +926,7 @@
     "conference": "INFORMS 2008",
     "date": "2007",
     "href": "https://koasas.kaist.ac.kr/handle/10203/260388",
-    "keywords": ["air traffic", "aviation", "optimization"],
+    "keywords": ["air traffic management", "aviation", "optimization"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -938,7 +938,7 @@
     "conference": "INFORMS 2007",
     "date": "2006",
     "href": "https://koasas.kaist.ac.kr/handle/10203/260410",
-    "keywords": ["air traffic", "aviation", "machine learning"],
+    "keywords": ["air traffic management", "aviation", "machine learning"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   },
@@ -950,7 +950,7 @@
     "conference": "AIAA Modeling and Simulations Technology Conference",
     "date": "2007",
     "href": "https://arc.aiaa.org/doi/pdf/10.2514/6.2007-6697",
-    "keywords": ["air traffic", "aviation", "infrastructure"],
+    "keywords": ["air traffic management", "aviation", "air navigation"],
     "podcast": "/audio/HUGAT.m4a",
     "podcast_long": "/audio/HUGAT_long.m4a"
   }
