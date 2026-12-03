@@ -61,11 +61,6 @@ function FacetGroup({ title, options, selected, onToggle, defaultOpen = true, cl
       >
         <span className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-500">
           {title}
-          {selected.length > 0 && (
-            <span className="rounded-full bg-slate-900 px-1.5 py-px text-[10px] font-semibold leading-4 text-white">
-              {selected.length}
-            </span>
-          )}
         </span>
         <Chevron open={open} />
       </button>
@@ -89,7 +84,6 @@ function FacetGroup({ title, options, selected, onToggle, defaultOpen = true, cl
                     className="h-4 w-4 shrink-0 cursor-pointer rounded border-slate-300 accent-slate-900"
                   />
                   <span className="flex-1">{label}</span>
-                  <span className="text-xs tabular-nums text-slate-400">{count}</span>
                 </label>
               </li>
             );
@@ -243,11 +237,8 @@ export default function PubCon() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   ), [datasets, matchesBase, selectedTypes, selectedYears, sortBy]);
 
-  const resultCount = sections.reduce((sum, s) => sum + s.items.length, 0);
-
-  const activeFilterCount =
-    selectedTypes.length + selectedYears.length + (selectedKeyword ? 1 : 0) +(titleSearch.trim() ? 1 : 0) + (selectedAuthor ? 1 : 0);
-  const hasActiveFilters = activeFilterCount > 0;
+  const hasActiveFilters =
+    selectedTypes.length > 0 || selectedYears.length > 0 || Boolean(selectedKeyword) || Boolean(titleSearch.trim()) || Boolean(selectedAuthor);
 
   const clearFilters = () => {
     setSelectedTypes([]);
@@ -298,11 +289,6 @@ export default function PubCon() {
             >
               <span className="flex items-center gap-2 text-sm font-semibold uppercase tracking-wider text-slate-600">
                 Filters
-                {activeFilterCount > 0 && (
-                  <span className="rounded-full bg-slate-900 px-1.5 py-px text-[10px] font-semibold leading-4 text-white">
-                    {activeFilterCount}
-                  </span>
-                )}
               </span>
               <Chevron open={filtersOpen} />
             </button>
@@ -409,11 +395,8 @@ export default function PubCon() {
           {/* Main content */}
           <div className="min-w-0 flex-1 lg:order-1">
 
-            {/* Result count + sort */}
-            <div className="mb-6 flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 pb-3">
-              <p className="text-sm text-slate-500">
-                <span className="font-semibold text-slate-700 tabular-nums">{resultCount}</span> publications
-              </p>
+            {/* Sort */}
+            <div className="mb-6 flex flex-wrap items-center justify-end gap-3 border-b border-slate-200 pb-3">
               <label className="flex items-center gap-2 text-sm text-slate-600">
                 <span className="font-medium">Sort by</span>
                 <select

@@ -51,7 +51,8 @@
     "funding_short": "NRF BP",
     "image": "/projectsImg/nrf.jpg",
     "budget": "2,100,000,000 KRW",
-    "active": true
+    "active": true,
+    "link":"https://urban.kaist.ac.kr/projects-bp.html"
   },
   {
     "id": 20232024,
