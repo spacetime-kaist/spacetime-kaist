@@ -151,6 +151,53 @@ const YoutubeGallery = ({ youtube }) => (
   </div>
 );
 
+/* A companion report: cover thumbnail beside a bilingual title, short intro and link. */
+const ReportBlock = ({ report }) => (
+  <section className="mt-8 border-t border-slate-200 pt-7">
+    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">
+      Public report
+    </p>
+    <div className="mt-4 flex flex-col gap-6 sm:flex-row">
+      {report.cover && (
+        <a
+          href={report.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-40 shrink-0 self-start"
+        >
+          <img
+            src={report.cover}
+            alt={`Cover of the report: ${report.title}`}
+            loading="lazy"
+            className="w-full rounded-md border border-slate-200"
+          />
+        </a>
+      )}
+      <div className="min-w-0">
+        <h4 className="text-xl font-semibold leading-snug text-slate-900">
+          {report.title}
+          {report.titleKo && (
+            <span lang="ko" className="mt-1 block text-base font-medium break-keep text-slate-500">
+              ({report.titleKo})
+            </span>
+          )}
+        </h4>
+        {report.desc?.map((paragraph, idx) => (
+          <p key={idx} className="mt-3 leading-relaxed text-slate-700">
+            {paragraph}
+          </p>
+        ))}
+        <div className="mt-5">
+          <ResourceLink href={report.href} label={report.linkLabel} />
+        </div>
+        {report.credit && (
+          <p className="mt-4 text-sm text-slate-500">{report.credit}</p>
+        )}
+      </div>
+    </div>
+  </section>
+);
+
 /* Custom renderers for markdown bodies. Inline styles are used because they
  * beat the global `.markdown > * { all: revert }` reset. */
 const markdownComponents = {
@@ -244,6 +291,8 @@ const ResearchDetailCard = (detail) => {
           {detail.youtube && <YoutubeGallery youtube={detail.youtube} />}
         </div>
       )}
+
+      {detail.report && <ReportBlock report={detail.report} />}
 
       {detail.footnote && (
         <div className="prose prose-sm mt-7 max-w-none border-t border-slate-100 pt-4 text-slate-500">
