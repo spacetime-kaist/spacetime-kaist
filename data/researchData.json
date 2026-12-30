@@ -152,7 +152,20 @@
             "/researchImg/uhus_sound.mp4",
             "Sonified representation of urban data"
           ]
-        ]
+        ],
+        "report": {
+          "title": "How Do Seoul's Commercial Districts Respond to Extreme Heat?",
+          "titleKo": "서울의 상권은 폭염에 어떻게 반응하는가",
+          "desc": [
+            "To show the general public and policymakers in Seoul how extreme heat touches the livelihoods of local merchants, we prepared an AI-written report on our study of how retail sales change on extremely hot days, drawing on 2024 card transactions from 422 neighborhoods across the city.",
+            "The report was written by Claude Opus 5.6, Anthropic’s AI model, and reviewed by our researchers.",
+            "You can read the full report below."
+          ],
+          "credit": "KAIST Urban AI Institute, in collaboration with Seoul AI Foundation and Seoul Metropolitan Government",
+          "cover": "/researchImg/uhus_report_cover.jpg",
+          "href": "/reports/uhus-seoul-heat-report-ko.pdf",
+          "linkLabel": "Read the report (PDF, in Korean)"
+        }
       }
     ]
   },
