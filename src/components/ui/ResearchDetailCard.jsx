@@ -155,7 +155,7 @@ const YoutubeGallery = ({ youtube }) => (
 const ReportBlock = ({ report }) => (
   <section className="mt-8 border-t border-slate-200 pt-7">
     <p className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">
-      Public report
+      AI Report
     </p>
     <div className="mt-4 flex flex-col gap-6 sm:flex-row">
       {report.cover && (
